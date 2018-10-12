@@ -1,0 +1,1 @@
+SnackBar will be used to show the action of undo after a deleted word
