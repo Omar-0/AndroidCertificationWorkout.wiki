@@ -10,6 +10,7 @@ The project has the following use cases:
 * on unchecked item will go back to unsorted elements
 * app will store last list of words
 * app will show latest list of words
+* on deleted word a snackbar will show with the action of undo
 
 
 
