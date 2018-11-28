@@ -13,6 +13,10 @@ String uri1 = "android.resource://" + getPackageName() + "/raw/demo";
 
 String uri2 = "android.resource://" + getPackageName() + "/" + R.raw.demo;
 
+Add Raw folder
+
+
+
 
 Assets
 
