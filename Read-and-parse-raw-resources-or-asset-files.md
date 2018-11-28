@@ -15,7 +15,7 @@ String uri2 = "android.resource://" + getPackageName() + "/" + R.raw.demo;
 
 Add Raw folder
 
-
+![](https://github.com/Omar-0/AndroidCertificationWorkout/blob/master/Screen%20Shot%202018-11-28%20at%203.13.17%20PM.png)
 
 
 Assets
